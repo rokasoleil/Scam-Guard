@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Phish & Tell",
+  "version": "1.1",
+  "description": "Checks the link you're on for phishing warning signs and explains why, so you learn to spot scams.",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Phish & Tell"
+  }
+}

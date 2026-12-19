@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Phish &amp; Tell</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <div class="phish-modal">
+
+    <div class="phish-header">
+      <h1>Phish &amp; Tell</h1>
+      <p>We scanned this link for you</p>
+    </div>
+
+    <div class="risk-card">
+      <div class="risk-circle" id="riskCircle">
+        <span id="riskScore">--</span>
+      </div>
+      <div class="risk-label" id="riskLabel">CHECKING…</div>
+    </div>
+
+    <div class="domain-card">
+      <h3>Detected Domain</h3>
+      <p class="detected" id="domain">—</p>
+
+      <div class="warning-box" id="reasonsBox">
+        <strong id="reasonsTitle">Why we flagged it</strong>
+        <ul id="reasons"></ul>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="safeBtn" class="safe-btn">Go Back to Safety</button>
+      <button id="proceedBtn" class="danger-btn">Proceed Anyway</button>
+    </div>
+
+  </div>
+
+  <script src="riskchecker.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
